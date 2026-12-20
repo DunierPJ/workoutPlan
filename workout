@@ -2,7 +2,7 @@
 	"date": "2026-12-20",
 	"version": "1.0.0",
 	"workoutPlan": {
-		"name": "PHUL - Treino Avançado ABCD",
+		"name": "PHUL - Treino Avançado",
 		"level": "Avançado",
 		"split": "ABCD",
 		"weeklySchedule": [
