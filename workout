@@ -1,0 +1,271 @@
+{
+	"date": "2026-12-20",
+	"version": "1.0.0",
+	"workoutPlan": {
+		"name": "PHUL - Treino Avançado ABCD",
+		"level": "Avançado",
+		"split": "ABCD",
+		"weeklySchedule": [
+			{
+				"day": "Segunda",
+				"workoutId": "A"
+			},
+			{
+				"day": "Terça",
+				"workoutId": "B"
+			},
+			{
+				"day": "Quarta",
+				"workoutId": null,
+				"activity": "Descanso ou cardio leve"
+			},
+			{
+				"day": "Quinta",
+				"workoutId": "C"
+			},
+			{
+				"day": "Sexta",
+				"workoutId": "D"
+			},
+			{
+				"day": "Sábado",
+				"workoutId": null,
+				"activity": "Descanso"
+			},
+			{
+				"day": "Domingo",
+				"workoutId": null,
+				"activity": "Descanso"
+			}
+		],
+		"workouts": [
+			{
+				"id": "A",
+				"title": "Superiores - Foco em Força",
+				"targetRIR": "1-2",
+				"restInterval": "120-180s",
+				"exercises": [
+					{
+						"name": "Supino reto com barra",
+						"sets": 4,
+						"minReps": 4,
+						"maxReps": 6,
+						"technicalFocus": "Escápulas retraídas e pés firmes no chão"
+					},
+					{
+						"name": "Remada curvada com barra",
+						"sets": 4,
+						"minReps": 4,
+						"maxReps": 6,
+						"technicalFocus": "Tronco estável, puxando a barra na linha do umbigo"
+					},
+					{
+						"name": "Desenvolvimento militar (em pé)",
+						"sets": 3,
+						"minReps": 5,
+						"maxReps": 7,
+						"technicalFocus": "Abdômen e glúteos contraídos para travar a lombar"
+					},
+					{
+						"name": "Barra fixa (com sobrecarga)",
+						"sets": 3,
+						"minReps": 6,
+						"maxReps": 8,
+						"technicalFocus": "Amplitude completa, estendendo bem os cotovelos na descida"
+					},
+					{
+						"name": "Rosca direta com barra W",
+						"sets": 3,
+						"minReps": 6,
+						"maxReps": 8,
+						"technicalFocus": "Cotovelos fixos ao lado do tronco, sem balanço"
+					},
+					{
+						"name": "Tríceps testa com barra",
+						"sets": 3,
+						"minReps": 6,
+						"maxReps": 8,
+						"technicalFocus": "Cotovelos apontados para o teto, controlando a fase excêntrica"
+					}
+				]
+			},
+			{
+				"id": "B",
+				"title": "Inferiores - Foco em Força",
+				"targetRIR": "1-2",
+				"restInterval": "120-180s",
+				"exercises": [
+					{
+						"name": "Agachamento livre",
+						"sets": 4,
+						"minReps": 4,
+						"maxReps": 6,
+						"technicalFocus": "Joelho alinhado com a ponta dos pés, quebrando a paralela"
+					},
+					{
+						"name": "Levantamento terra convencional",
+						"sets": 3,
+						"minReps": 4,
+						"maxReps": 5,
+						"technicalFocus": "Coluna neutra, iniciando o movimento empurrando o chão"
+					},
+					{
+						"name": "Leg press 45°",
+						"sets": 3,
+						"minReps": 8,
+						"maxReps": 10,
+						"technicalFocus": "Pés na largura dos ombros, sem tirar o quadril do banco"
+					},
+					{
+						"name": "Mesa flexora",
+						"sets": 3,
+						"minReps": 8,
+						"maxReps": 10,
+						"technicalFocus": "Quadril pressionado contra o banco durante toda a flexão"
+					},
+					{
+						"name": "Panturrilha em pé (máquina ou Smith)",
+						"sets": 4,
+						"minReps": 8,
+						"maxReps": 12,
+						"technicalFocus": "Pausa de 1 segundo no alongamento máximo e no pico"
+					},
+					{
+						"name": "Abdominal roda ou infra na barra",
+						"sets": 3,
+						"minReps": 10,
+						"maxReps": 15,
+						"technicalFocus": "Foco na flexão da coluna, evitando apenas dobrar o quadril"
+					}
+				]
+			},
+			{
+				"id": "C",
+				"title": "Superiores - Foco em Hipertrofia",
+				"targetRIR": "0-1",
+				"restInterval": "60-90s",
+				"exercises": [
+					{
+						"name": "Supino inclinado com halteres",
+						"sets": 4,
+						"minReps": 8,
+						"maxReps": 12,
+						"technicalFocus": "Banco a 30°, alongando bem o peitoral na descida"
+					},
+					{
+						"name": "Puxada alta (pegada aberta ou neutra)",
+						"sets": 4,
+						"minReps": 8,
+						"maxReps": 12,
+						"technicalFocus": "Depressão escapular antes de puxar a barra até o peito"
+					},
+					{
+						"name": "Crossover (polia alta)",
+						"sets": 3,
+						"minReps": 12,
+						"maxReps": 15,
+						"technicalFocus": "Pico de contração de 1 segundo no centro"
+					},
+					{
+						"name": "Remada unilateral (serrote)",
+						"sets": 3,
+						"minReps": 10,
+						"maxReps": 12,
+						"technicalFocus": "Puxar o halter em direção ao quadril para ativar o latíssimo"
+					},
+					{
+						"name": "Elevação lateral com halteres",
+						"sets": 4,
+						"minReps": 12,
+						"maxReps": 15,
+						"technicalFocus": "Cotovelos semiflexionados, elevando até a linha dos ombros"
+					},
+					{
+						"name": "Crucifixo inverso (máquina ou halter)",
+						"sets": 3,
+						"minReps": 12,
+						"maxReps": 15,
+						"technicalFocus": "Foco no deltoide posterior sem juntar demais as escápulas"
+					},
+					{
+						"name": "Bi-set: Rosca martelo + Tríceps corda",
+						"sets": 3,
+						"minReps": 10,
+						"maxReps": 12,
+						"technicalFocus": "Sem descanso entre os dois exercícios"
+					}
+				]
+			},
+			{
+				"id": "D",
+				"title": "Inferiores - Foco em Hipertrofia",
+				"targetRIR": "0-1",
+				"restInterval": "60-90s",
+				"exercises": [
+					{
+						"name": "Agachamento hack ou frontal",
+						"sets": 4,
+						"minReps": 8,
+						"maxReps": 12,
+						"technicalFocus": "Maior flexão de joelho para ênfase em quadríceps"
+					},
+					{
+						"name": "Stiff com barra ou halteres",
+						"sets": 4,
+						"minReps": 8,
+						"maxReps": 12,
+						"technicalFocus": "Joelhos semiflexionados, descendo até o limite da mobilidade posterior"
+					},
+					{
+						"name": "Agachamento búlgaro",
+						"sets": 3,
+						"minReps": 10,
+						"maxReps": 12,
+						"technicalFocus": "Tronco levemente inclinado à frente para maximizar glúteos e quadríceps"
+					},
+					{
+						"name": "Cadeira extensora",
+						"sets": 3,
+						"minReps": 12,
+						"maxReps": 15,
+						"technicalFocus": "Última série com drop-set (reduzir 20-30% da carga e ir até a falha)"
+					},
+					{
+						"name": "Cadeira flexora",
+						"sets": 3,
+						"minReps": 12,
+						"maxReps": 15,
+						"technicalFocus": "Controlar o retorno em 2 a 3 segundos"
+					},
+					{
+						"name": "Panturrilha sentado",
+						"sets": 4,
+						"minReps": 12,
+						"maxReps": 15,
+						"technicalFocus": "Ênfase no músculo sóleo; movimento cadenciado"
+					}
+				]
+			}
+		],
+		"progressionBlock": {
+			"durationWeeks": 8,
+			"phases": [
+				{
+					"weeks": "1-2",
+					"name": "Adaptação",
+					"description": "Ajuste as cargas deixando 2 repetições na reserva em todos os exercícios."
+				},
+				{
+					"weeks": "3-7",
+					"name": "Sobrecarga Dupla",
+					"description": "Mantenha o peso até atingir o topo da faixa de repetições em todas as séries; na sessão seguinte, aumente a carga em 2% a 5% e volte para a base das repetições."
+				},
+				{
+					"weeks": "8",
+					"name": "Deload",
+					"description": "Reduza o volume pela metade (2 séries por exercício) mantendo as cargas para dissipar a fadiga acumulada."
+				}
+			]
+		}
+	}
+}
