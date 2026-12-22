@@ -69,8 +69,8 @@
 					{
 						"name": "Barra fixa",
 						"sets": 3,
-						"minReps": 6,
-						"maxReps": 8,
+						"minReps": 3,
+						"maxReps": 6,
 						"technicalFocus": "Amplitude completa, estendendo bem os cotovelos na descida"
 					},
 					{
